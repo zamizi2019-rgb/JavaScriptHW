@@ -70,7 +70,8 @@ document.querySelector('#load').addEventListener('click', () => {
 
     if (value === '') {
         result.textContent = 'Cookie не найдена';
-    } else {
+    } 
+    else {
         nameInput.value = value;
         result.textContent = 'Имя из cookie: ' + value;
     }
