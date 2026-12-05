@@ -92,7 +92,7 @@ restoreButton.addEventListener('click', () => {
         result.textContent = 'Восстановлено участников: ' + team.length;
     }
     catch (error) {
-        result.textContent = 'Сохранение повреждено: ' + error.message;
+        result.textContent = 'Ошибка: ' + error.message;
     }
 });
 
